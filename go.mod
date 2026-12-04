@@ -3,7 +3,7 @@ module github.com/northwood-labs/csp-parser
 go 1.25.0
 
 require (
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/log v1.0.1
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/nlnwa/whatwg-url v0.6.2
 	github.com/northwood-labs/cli-helpers v0.0.0-20240514222150-ad603e1e5510
